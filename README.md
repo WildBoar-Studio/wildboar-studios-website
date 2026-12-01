@@ -18,7 +18,7 @@ why this repo was named `wildboar-studio.github.io` before it was renamed).
 /yapit/privacy/       YapIt privacy policy (draft, pre-release)
 /classtrack/privacy/  ClassTrack privacy policy (draft, pre-release)
 /classtrack/terms/    ClassTrack Terms of Service (draft, pre-release)
-/app-ads.txt          AdMob authorized-sellers (pub-1221342134311644)
+/app-ads.txt          AdMob authorized-sellers (pub-1221342134311644 legacy + pub-7001223222872696)
 /assets/              styles.css, logos, favicons, OG image
 ```
 
