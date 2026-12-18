@@ -27,12 +27,8 @@ of each app. Nothing is broken in the meantime:
 - [ ] Add the new app's App Store link to the website app card (replace "Coming soon").
 
 ## Before ClassTrack first public release
-- [ ] Finalize the draft privacy policy (`/classtrack/privacy/`) — remove the "Draft — pending
-      Google Play release" note once reviewed (legal/compliance review of the Children's
-      Privacy wording and the backup/speech statements).
-- [ ] Finalize the draft Terms of Service (`/classtrack/terms/`) — legal review (minors/parental
-      consent, Colorado venue, liability cap), then remove the "Draft" note. The voice-capture
-      text in both documents assumes the on-device-only build (classtrack PR #35) is what ships.
+- [x] Privacy policy (`/classtrack/privacy/`): draft note removed 2026-12-17 after checking it against the iOS build (no accounts/server, on-device speech on iPhone/iPad, iCloud backup row, children's statement). Legal review of the Children's Privacy wording is still recommended.
+- [x] Terms of Service (`/classtrack/terms/`): draft note removed 2026-12-17 (owner decision); store wording updated for the App Store release. No separate legal review was done on the minors/consent, Colorado venue and liability-cap text.
 - [ ] Google Play Console: Privacy policy URL → `https://wildboarstudios.io/classtrack/privacy/`;
       contact/support → `https://wildboarstudios.io/support/` (support@wildboarstudios.io).
 - [ ] If ClassTrack ships on iOS: Support URL + Privacy URL as for Selah, and confirm the
