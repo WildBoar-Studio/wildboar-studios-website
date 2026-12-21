@@ -36,6 +36,13 @@ of each app. Nothing is broken in the meantime:
 - [x] Add the Google Play link to the website app card (done; `com.wildboar.classtrack`).
 - [ ] When the iOS build ships, add the App Store link to the ClassTrack card.
 
+## Before EZ Slumber first release (Google Play internal testing first)
+- [ ] Google Play Console: Privacy policy URL → `https://wildboarstudios.io/ezslumber/privacy/`;
+      support → `https://wildboarstudios.io/ezslumber/support/` (support@wildboarstudios.io).
+- [ ] Re-check the privacy policy against the release build (permissions table, Free Library
+      = only network use, no analytics/ads; Android backup of settings).
+- [ ] When it's live: swap the "Coming soon" badge for the store link(s) on the homepage card.
+
 ## Other (whenever convenient)
 - [ ] AdMob: after the marketing URLs above are live on a new version, open AdMob →
       Apps → View all apps → app-ads.txt → expand the app → "Check for updates" to
